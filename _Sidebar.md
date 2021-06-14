@@ -1,11 +1,11 @@
-### [🏡  Home](https://github.com/SKM-Talk/SKM-Talk/wiki)
+### [🏡  Home](https://github.com/thatz-right/thats-right/wiki)
 
 
 ### 📄  Documents
-- [Git Flow](https://github.com/SKM-Talk/SKM-Talk/wiki/Git-flow)
+- [Git Flow](https://github.com/thatz-right/thats-right/wiki/Git-flow)
 - [Backlog]
 - [UI Prototype]
-- [Tech Stack](https://github.com/SKM-Talk/SKM-Talk/wiki/Tech-Stack)
+- [Tech Stack](https://github.com/thatz-right/thats-right/wiki/Tech-Stack)
 - [ERD]
 
 ### 📌 Rules
